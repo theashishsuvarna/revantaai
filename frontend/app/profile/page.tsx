@@ -91,11 +91,11 @@ export default function ProfilePage() {
       if (currentSubscription?.auto_debit_enabled) {
         setPaymentMode("autodebit");
         setAutoDebitDay(currentSubscription.auto_debit_day);
-      } else if ((currentSubscription?.coupon_code || "").trim() && currentSubscription.total_amount === 0) {
+      } else if ((currentSubscription?.coupon_code || "").trim() && currentSubscription?.total_amount === 0) {
         setPaymentMode("coupon");
       } else if ((currentSubscription?.utr || "").trim()) {
         setPaymentMode("upi");
-        setTransactionRef(currentSubscription.utr);
+        setTransactionRef(currentSubscription?.utr || "");
       }
     })();
 

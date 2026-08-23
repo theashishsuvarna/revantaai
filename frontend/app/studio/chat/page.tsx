@@ -235,6 +235,7 @@ export default function StudioChatPage() {
   const [isThinking, setIsThinking] = useState(false);
   const [activeCompany, setActiveCompany] = useState("");
   const [historyTurns, setHistoryTurns] = useState<ChatTurn[]>([]);
+  const activeRequest = useRef<boolean>(true);
   const [messages, setMessages] = useState<Message[]>([
     {
       id: "m0",
@@ -251,14 +252,14 @@ export default function StudioChatPage() {
   }, [token, router]);
 
   useEffect(() => {
-    let active = true;
+    activeRequest.current = true;
     if (token == null) {
       return;
     }
 
     void (async () => {
       const [currentIntake, turns] = await Promise.all([fetchCurrentIntake(token), fetchWorkspaceChatHistory(token)]);
-      if (active === false) {
+      if (activeRequest.current === false) {
         return;
       }
       setIntake(currentIntake);
@@ -270,7 +271,7 @@ export default function StudioChatPage() {
     })();
 
     return () => {
-      active = false;
+      activeRequest.current = false;
     };
   }, [token]);
 

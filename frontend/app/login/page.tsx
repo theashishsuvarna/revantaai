@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { FormEvent, useEffect, useState } from "react";
+import { FormEvent, Suspense, useEffect, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 
 import { SessionUser } from "@/lib/types";
@@ -13,7 +13,7 @@ const loginValuePoints = [
   "Subscriber tools open only when the workspace brief and access layer are aligned."
 ];
 
-export default function LoginPage() {
+function LoginPageContent() {
   const router = useRouter();
   const searchParams = useSearchParams();
   const token = useUserStore((state) => state.token);
@@ -143,5 +143,13 @@ export default function LoginPage() {
         </div>
       </section>
     </div>
+  );
+}
+
+export default function LoginPage() {
+  return (
+    <Suspense fallback={<div className="mono-panel p-6 text-sm text-zinc-600">Loading login…</div>}>
+      <LoginPageContent />
+    </Suspense>
   );
 }

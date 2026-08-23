@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 
 import { fetchCurrentSubscription } from "@/lib/account";
 import { buildWorkspaceBrief, companyGoal, fetchCurrentIntake } from "@/lib/intake";
@@ -63,6 +63,7 @@ export default function WorkspacePage() {
 
   const [subscription, setSubscription] = useState<Subscription | null | undefined>(undefined);
   const [intake, setIntake] = useState<IntakeRecord | null>(null);
+  const activeRequest = useRef<boolean>(true);
 
   useEffect(() => {
     if (token != null) {
@@ -72,7 +73,7 @@ export default function WorkspacePage() {
   }, [token, router]);
 
   useEffect(() => {
-    let active = true;
+    activeRequest.current = true;
     if (token == null) {
       return;
     }
@@ -82,7 +83,7 @@ export default function WorkspacePage() {
         fetchCurrentSubscription(token),
         fetchCurrentIntake(token)
       ]);
-      if (active === false) {
+      if (activeRequest.current === false) {
         return;
       }
       setSubscription(currentSubscription);
@@ -90,7 +91,7 @@ export default function WorkspacePage() {
     })();
 
     return () => {
-      active = false;
+      activeRequest.current = false;
     };
   }, [token]);
 

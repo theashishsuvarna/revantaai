@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 import { fetchCurrentSubscription } from "@/lib/account";
 import { planCatalog } from "@/lib/plans";
@@ -13,16 +13,17 @@ export default function PricingPage() {
   const router = useRouter();
   const token = useUserStore((state) => state.token);
   const [subscription, setSubscription] = useState<Subscription | null>(null);
+  const activeRequest = useRef<boolean>(true);
 
   useEffect(() => {
-    let active = true;
+    activeRequest.current = true;
     if (token == null) {
       return;
     }
 
     void (async () => {
       const current = await fetchCurrentSubscription(token);
-      if (active === false) {
+      if (activeRequest.current === false) {
         return;
       }
       setSubscription(current);
@@ -32,7 +33,7 @@ export default function PricingPage() {
     })();
 
     return () => {
-      active = false;
+      activeRequest.current = false;
     };
   }, [token, router]);
 
