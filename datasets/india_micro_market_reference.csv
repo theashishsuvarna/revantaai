@@ -1,0 +1,71 @@
+city,state,business_type,area_name,priority,launch_role,ideal_format,daypart,fit_reason,ideal_for
+Mumbai,Maharashtra,Automotive,BKC,100,Flagship showroom,experience-centre,Full-day,"Corporate premium catchment, luxury visibility, and high-spend weekday movement.",Premium automotive flagship
+Mumbai,Maharashtra,Automotive,Lower Parel,94,Flagship showroom,experience-centre,Afternoon to evening,"Premium lifestyle traffic, destination retail, and strong aspirational visibility.",Luxury auto experience zone
+Mumbai,Maharashtra,Automotive,Powai - Hiranandani,89,Secondary showroom,experience-centre,Evening and weekend,"Affluent residential base with strong family buying power and repeat weekend visits.",Upper-premium residential catchment
+Mumbai,Maharashtra,Automotive,Andheri West - Link Road,84,Support showroom,high-street,Afternoon to evening,"High vehicle movement and broad west-side connectivity for test-drive pull.",Urban premium support showroom
+Mumbai,Maharashtra,Cafe,Bandra West,98,Flagship cafe,high-street,Morning to late evening,"Dense premium cafe culture, creator economy traffic, and high repeat behavior.",Signature cafe launch
+Mumbai,Maharashtra,Cafe,Lower Parel,92,Scale cafe,mall,All-day,"Office crowd plus destination retail makes it strong for premium beverage throughput.",Mall-led cafe format
+Mumbai,Maharashtra,Cafe,Powai,89,Neighborhood cafe,high-street,Morning to evening,"Tech-residential mix with solid weekday repeat and delivery potential.",Community cafe cluster
+Mumbai,Maharashtra,Cafe,Fort - Kala Ghoda,86,Brand cafe,high-street,Morning to evening,"Office, tourism, and culture footfall support premium beverage positioning.",City-core cafe presence
+Mumbai,Maharashtra,Restaurant,Bandra West,97,Flagship dining,high-street,Lunch to late night,"High-income diners, media crowd, and premium dine-out culture.",Premium casual dining
+Mumbai,Maharashtra,Restaurant,Lower Parel,95,Scale dining,high-street,Evening to late night,"Nightlife + premium mall ecosystem supports high-ticket food occasions.",High-energy dining cluster
+Mumbai,Maharashtra,Restaurant,Andheri West,90,Scale dining,high-street,Lunch to late night,"Strong west-side demand, entertainment crowd, and delivery density.",Urban casual dining
+Mumbai,Maharashtra,Restaurant,Juhu,87,Destination dining,high-street,Evening to late night,"Affluent family and celebrity-led catchment with strong dine-out recall.",Destination restaurant
+Mumbai,Maharashtra,Street Food,Mohammed Ali Road - Bhendi Bazaar,100,Night cluster,compact outlet,Evening to late night,"Heavy non-veg demand, seasonal festival traffic, and strong late-night food behavior.",Non-veg street food or late-night dining
+Mumbai,Maharashtra,Street Food,Dadar West - Shivaji Park,96,Transit cluster,compact outlet,Commute and evening,"Strong Maharashtrian snack habit, commuter footfall, and vada pav recall.",Snack-led quick service
+Mumbai,Maharashtra,Street Food,Ghatkopar Khau Galli,91,Scale cluster,kiosk,Evening,"High experimentation with affordable snacks and dense evening walk-in traffic.",Multi-snack street food format
+Mumbai,Maharashtra,Street Food,Juhu Beach,84,Tourist cluster,kiosk,Evening,"Tourist and family snack demand with visible impulse buying.",Tourist-led snack format
+Mumbai,Maharashtra,Clothing,Linking Road - Bandra,98,Flagship fashion,high-street,Afternoon to evening,"High style visibility, youth demand, and strong fashion discovery behavior.",Fast fashion or premium apparel
+Mumbai,Maharashtra,Clothing,Lower Parel - Phoenix,95,Destination fashion,mall,All-day,"Premium retail environment with strong cross-category spend depth.",Mall-led apparel flagship
+Mumbai,Maharashtra,Clothing,Colaba Causeway,88,Street retail,high-street,Afternoon to evening,"Tourist and style-led footfall supports fashion and accessory conversion.",Street-led fashion retail
+Mumbai,Maharashtra,Clothing,Hill Road - Bandra,86,Support retail,high-street,Afternoon to evening,"Value-premium fashion traffic with strong local catchment.",Support apparel cluster
+Mumbai,Maharashtra,Retail,Lower Parel - Phoenix,97,Destination retail,mall,All-day,"Best blend of premium demand, visibility, and category adjacency.",Flagship lifestyle retail
+Mumbai,Maharashtra,Retail,R City - Ghatkopar,88,Scale retail,mall,Afternoon to evening,"Family-heavy east-side demand with strong organized retail habit.",Mall-based family retail
+Mumbai,Maharashtra,Retail,Colaba Causeway,85,Street retail,high-street,Afternoon to evening,"Tourist plus impulse-driven discovery supports compact premium retail.",Discovery-led retail
+Mumbai,Maharashtra,Retail,Powai,84,Neighborhood retail,high-street,Evening,"Affluent residential cluster with repeat-led daily lifestyle spend.",Neighborhood lifestyle retail
+Mumbai,Maharashtra,Bar,Lower Parel,99,Flagship nightlife,high-street,Evening to late night,"Strong nightlife demand, office crowd, and premium spend readiness.",Cocktail bar or premium nightlife
+Mumbai,Maharashtra,Bar,Bandra West,95,Scale nightlife,high-street,Evening to late night,"High social circulation and strong influencer-led nightlife relevance.",Urban premium bar
+Mumbai,Maharashtra,Bar,Andheri West,89,Scale nightlife,high-street,Evening to late night,"Entertainment ecosystem supports steady evening and post-event demand.",Mass-premium bar
+Mumbai,Maharashtra,Bar,BKC,84,Corporate bar,high-street,Evening,"Corporate dinners and after-hours premium spends support concise menus.",Corporate-led nightlife format
+Pune,Maharashtra,Automotive,Baner - Balewadi High Street,96,Flagship showroom,experience-centre,Afternoon to evening,"Affluent west-side expansion zone with premium family demand.",Premium automotive flagship
+Pune,Maharashtra,Automotive,Kalyani Nagar - Koregaon Park,92,Secondary showroom,experience-centre,Afternoon to evening,"High-income premium catchment with aspirational urban buyers.",Upper-premium auto presence
+Pune,Maharashtra,Automotive,Kharadi,88,Scale showroom,high-street,Evening,"Fast-growing office-residential cluster with strong new-age spender mix.",Growth automotive market
+Pune,Maharashtra,Automotive,Viman Nagar,83,Support showroom,high-street,Afternoon to evening,"Airport-side premium convenience with broad east Pune visibility.",Urban support showroom
+Pune,Maharashtra,Cafe,Koregaon Park,98,Flagship cafe,high-street,Morning to late evening,"Most reliable premium cafe demand with lifestyle-led repeat visits.",Premium cafe launch
+Pune,Maharashtra,Cafe,Baner - Balewadi High Street,94,Scale cafe,high-street,Morning to late evening,"Young affluent crowd with high social and evening cafe traffic.",Urban lifestyle cafe
+Pune,Maharashtra,Cafe,FC Road - JM Road,88,Student cafe,high-street,Afternoon to evening,"Dense student catchment supports affordable premium beverage pull.",Student-heavy cafe format
+Pune,Maharashtra,Cafe,Kalyani Nagar,86,Neighborhood cafe,high-street,Morning to evening,"Premium residential catchment with strong weekday repeat.",Community cafe cluster
+Pune,Maharashtra,Restaurant,Koregaon Park,97,Flagship dining,high-street,Lunch to late night,"Premium dining culture and strong nightlife spillover.",Premium casual dining
+Pune,Maharashtra,Restaurant,Kalyani Nagar,92,Scale dining,high-street,Lunch to late night,"Affluent east-side catchment with strong dine-out frequency.",Urban upscale restaurant
+Pune,Maharashtra,Restaurant,Baner,89,Scale dining,high-street,Evening to late night,"Young professional and family catchment supports repeat dining.",Mass-premium restaurant
+Pune,Maharashtra,Restaurant,FC Road - JM Road,84,High-volume dining,high-street,Evening,"Student and youth crowd supports mid-ticket food throughput.",High-volume youth dining
+Pune,Maharashtra,Street Food,FC Road,98,Transit cluster,kiosk,Evening,"High student footfall and low-ticket snack demand with strong walk-in density.",Street snacks and quick bites
+Pune,Maharashtra,Street Food,JM Road - Deccan,92,Transit cluster,kiosk,Commute and evening,"Dense central movement supports snack counters and grab-and-go formats.",Quick service snack counter
+Pune,Maharashtra,Street Food,Koregaon Park,85,Late-night cluster,compact outlet,Evening to late night,"Premium late-night crowd supports differentiated non-veg and street-inspired formats.",Late-night food format
+Pune,Maharashtra,Street Food,Viman Nagar,82,Scale cluster,kiosk,Evening,"Airport-side youth crowd and food delivery demand support compact food formats.",Compact fast food
+Pune,Maharashtra,Clothing,FC Road,95,Flagship fashion,high-street,Afternoon to evening,"Strong youth-led discovery and steady apparel spending.",Youth fashion flagship
+Pune,Maharashtra,Clothing,Phoenix Marketcity - Viman Nagar,92,Destination fashion,mall,All-day,"Organized premium retail environment with higher basket sizes.",Mall-led apparel launch
+Pune,Maharashtra,Clothing,Koregaon Park,87,Boutique retail,high-street,Afternoon to evening,"Upscale lifestyle crowd supports premium capsule lines.",Premium apparel boutique
+Pune,Maharashtra,Clothing,Baner,84,Support retail,high-street,Evening,"Fast-growing west Pune catchment with solid family spend.",Support fashion cluster
+Pune,Maharashtra,Bar,Koregaon Park,100,Flagship nightlife,high-street,Evening to late night,"Most established nightlife district for premium alcohol-led experiences.",Nightlife-first venue
+Pune,Maharashtra,Bar,Baner - Balewadi High Street,95,Scale nightlife,high-street,Evening to late night,"Strong late-evening traffic from affluent west Pune customers.",Mass-premium nightlife
+Pune,Maharashtra,Bar,Kalyani Nagar,90,Premium nightlife,high-street,Evening to late night,"Affluent east-side crowd with premium dine-out and bar overlap.",Premium bar format
+Pune,Maharashtra,Bar,Viman Nagar,84,Urban nightlife,high-street,Evening to late night,"Young working population and airport-side convenience support bar demand.",Urban evening format
+Bengaluru,Karnataka,Cafe,Indiranagar,98,Flagship cafe,high-street,Morning to late evening,"Dense premium cafe culture and strong weekday + weekend repeat.",Premium cafe launch
+Bengaluru,Karnataka,Cafe,Koramangala,95,Scale cafe,high-street,Morning to late evening,"Startup, student, and creator density support frequent visits.",Urban cafe cluster
+Bengaluru,Karnataka,Bar,Indiranagar,100,Flagship nightlife,high-street,Evening to late night,"Reliable nightlife concentration and high spend readiness.",Nightlife bar launch
+Bengaluru,Karnataka,Bar,Church Street,93,Scale nightlife,high-street,Evening to late night,"Strong youth and visitor concentration with late-night movement.",Bar and music venue
+Bengaluru,Karnataka,Electronics,Whitefield,94,Experience retail,mall,All-day,"Tech-heavy affluent catchment supports experience-led electronics sales.",Consumer electronics flagship
+Bengaluru,Karnataka,Automotive,Outer Ring Road - Bellandur,90,Experience showroom,high-street,Afternoon to evening,"High-income tech corridor with premium commuter base.",Premium automotive support
+New Delhi,Delhi,Clothing,Khan Market,98,Premium boutique,high-street,Afternoon to evening,"Luxury and premium shopper density with strong brand visibility.",Premium fashion launch
+New Delhi,Delhi,Retail,Connaught Place,94,Flagship retail,high-street,All-day,"Historic city-core footfall and strong multi-category discovery.",Flagship retail launch
+New Delhi,Delhi,Cafe,Khan Market,95,Premium cafe,high-street,Morning to evening,"Affluent repeat customers and destination leisure traffic.",Premium cafe launch
+New Delhi,Delhi,Restaurant,Aerocity,91,Destination dining,high-street,Evening to late night,"Hotel and airport-led premium dining pull.",Premium destination restaurant
+Hyderabad,Telangana,Cafe,Jubilee Hills,96,Flagship cafe,high-street,Morning to late evening,"Premium residential and lifestyle catchment with solid repeat behavior.",Premium cafe launch
+Hyderabad,Telangana,Restaurant,Banjara Hills,94,Flagship dining,high-street,Lunch to late night,"Established premium dining market with high spend depth.",Premium casual dining
+Hyderabad,Telangana,Bar,Jubilee Hills,92,Premium nightlife,high-street,Evening to late night,"Strong affluent nightlife audience with premium occasion demand.",Premium bar
+Hyderabad,Telangana,Automotive,Gachibowli,89,Scale showroom,high-street,Afternoon to evening,"High-income office-residential cluster with strong vehicle demand.",Automotive growth cluster
+Chennai,Tamil Nadu,Clothing,Nungambakkam,93,Flagship fashion,high-street,Afternoon to evening,"Premium central retail corridor with strong brand discovery.",Apparel flagship
+Chennai,Tamil Nadu,Retail,Anna Nagar,89,Neighborhood retail,high-street,Afternoon to evening,"Affluent family-heavy catchment with repeat-led lifestyle spend.",Family retail launch
+Chennai,Tamil Nadu,Cafe,OMR,87,Community cafe,high-street,Morning to evening,"Office and student density supports weekday beverage volume.",Workday cafe cluster
+Chennai,Tamil Nadu,Automotive,Anna Nagar,85,Support showroom,high-street,Afternoon to evening,"Stable premium family catchment for automotive visibility.",Support automotive showroom

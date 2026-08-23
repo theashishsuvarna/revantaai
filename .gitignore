@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.sqlite3
+
+# AI artifacts
+ai_models/artifacts/*.pt
+ai_models/artifacts/*.npy
+
+# Node
+frontend/node_modules/
+frontend/.next/
+
+# Env
+.env
+backend/.env
+frontend/.env.local
+
+# macOS
+.DS_Store
+
+.env*
+.next/
+.vercel/
+node_modules/
+.DS_Store
+
+backend/data/*.db
+*.tsbuildinfo

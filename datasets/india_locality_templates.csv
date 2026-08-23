@@ -1,0 +1,42 @@
+area_type,business_type,area_label_template,priority,launch_role,ideal_format,daypart,signal_reason,ideal_for
+Metro,Automotive,{city} Premium Commercial Spine,92,Flagship showroom,experience-centre,Full-day,"REVANTA inferred a premium commercial-auto corridor using metro demand, income depth, and category-fit signals.",Premium automotive flagship
+Metro,Automotive,{city} High Visibility Arterial,88,Support showroom,experience-centre,Afternoon to evening,"Major metro traffic and category visibility support premium test-drive and showroom discovery.",Support automotive showroom
+Urban,Automotive,{city} Main Auto Corridor,84,Scale showroom,high-street,Afternoon to evening,"Urban premium mobility demand supports a showroom-led presence without full flagship cost.",Urban automotive rollout
+Tier-2,Automotive,{city} Highway Growth Belt,80,Growth showroom,high-street,Afternoon to evening,"Tier-2 premium demand is usually strongest along highway-facing commercial growth belts.",Emerging automotive market
+Metro,Clothing,{city} Premium High Street,94,Flagship fashion,high-street,Afternoon to evening,"Metro fashion launches perform best in premium high-street discovery zones.",Premium apparel launch
+Metro,Clothing,{city} Destination Mall Cluster,91,Destination fashion,mall,All-day,"Mall-led premium traffic supports branded apparel and accessory conversion.",Mall-led fashion retail
+Urban,Clothing,{city} Main Fashion Market,86,Scale retail,high-street,Afternoon to evening,"Urban branded shopping typically consolidates around one high-recall fashion market.",Scale apparel retail
+Tier-2,Clothing,{city} Main Bazaar Road,82,Support retail,high-street,Afternoon to evening,"Tier-2 apparel demand concentrates around main branded shopping streets and market roads.",Mass-premium apparel
+Metro,Cafe,{city} Lifestyle Cafe Quarter,94,Flagship cafe,high-street,Morning to late evening,"Metro cafe demand is strongest in premium lifestyle zones with repeat visit behavior.",Signature cafe launch
+Urban,Cafe,{city} Work and Social District,90,Scale cafe,high-street,Morning to evening,"Work-meeting traffic and social circulation support premium cafe throughput.",Urban cafe rollout
+Tier-2,Cafe,{city} College and Office Belt,84,Community cafe,high-street,Afternoon to evening,"Tier-2 cafes perform best near student and office-linked mixed-use corridors.",Community cafe cluster
+Metro,Restaurant,{city} Premium Dining Belt,94,Flagship dining,high-street,Lunch to late night,"Metro restaurants scale best in premium dine-out corridors with strong late evening demand.",Premium dining cluster
+Urban,Restaurant,{city} Family Dining Spine,88,Scale dining,high-street,Lunch to late night,"Urban dining demand usually consolidates around one family-led restaurant cluster.",Urban casual dining
+Tier-2,Restaurant,{city} Main Food Market,84,Growth dining,high-street,Evening,"Tier-2 food brands perform best around high-recall evening dining streets.",Emerging restaurant cluster
+Metro,Street Food,{city} Transit and Snack Cluster,92,Transit cluster,compact outlet,Commute and evening,"Fast-turn street food formats perform best near transit-led snack movement.",High-footfall snack format
+Urban,Street Food,{city} Main Bazaar Snack Belt,88,Scale cluster,compact outlet,Evening,"Urban snack behavior concentrates around main bazaar and evening walk-in corridors.",Street-led food format
+Tier-2,Street Food,{city} Bus Stand Market,84,Local cluster,kiosk,Evening,"Tier-2 affordable food demand usually concentrates near bus stands and dense market cores.",Value street food format
+Tier-3,Street Food,{city} Weekly Market Chowk,78,Starter cluster,kiosk,Evening,"Tier-3 and smaller-town snack demand is strongest around weekly market and chowk-led footfall.",Starter snack format
+Semi-Urban,Street Food,{city} Highway Junction Market,76,Starter cluster,kiosk,Evening,"Semi-urban food movement often centers around highway junctions and market nodes.",Roadside snack format
+Tier-3,Street Food,{city} District Town Core,82,Starter cluster,compact outlet,Evening,"District-town food demand usually builds around one recognizable chowk or central market street.",District-town snack format
+Semi-Urban,Street Food,{city} Tehsil Bazaar,79,Starter cluster,kiosk,Evening,"Tehsil and sub-district bazaars carry dense value-led snack and evening walk-in demand.",Sub-district snack format
+Semi-Urban,Street Food,{city} Village Cluster Roadhead,74,Starter cluster,kiosk,Evening,"Village-linked footfall often concentrates near the main roadhead that aggregates multiple surrounding settlements.",Village-cluster snack format
+Metro,Bar,{city} Nightlife Core,95,Flagship nightlife,high-street,Evening to late night,"Metro nightlife brands perform best in dense premium evening districts.",Premium nightlife launch
+Urban,Bar,{city} Dining and Bar Quarter,88,Scale nightlife,high-street,Evening to late night,"Urban nightlife demand clusters around one recognized dining and bar corridor.",Urban bar rollout
+Metro,Electronics,{city} Experience Retail District,92,Flagship retail,mall,All-day,"Experience-led electronics brands scale best in organized premium retail districts.",Experience electronics flagship
+Urban,Electronics,{city} Device Retail Spine,86,Scale retail,high-street,Afternoon to evening,"Urban electronics sell-through improves in device-led shopping belts.",Electronics rollout
+Tier-2,Electronics,{city} Main Commercial Hub,82,Support retail,high-street,Afternoon to evening,"Tier-2 device demand concentrates in a single commercial shopping spine.",Consumer electronics market
+Metro,Retail,{city} Lifestyle Retail Corridor,92,Flagship retail,mall,All-day,"Lifestyle and category-led retail performs best in organized premium demand zones.",Flagship lifestyle retail
+Urban,Retail,{city} Family Shopping Cluster,86,Scale retail,high-street,Afternoon to evening,"Urban retail demand often consolidates in one family shopping corridor.",Family retail rollout
+Tier-2,Retail,{city} Central Market Road,80,Support retail,high-street,Afternoon to evening,"Tier-2 organized retail normally grows first around central market roads.",Mass-premium retail
+Tier-3,Retail,{city} District Market Spine,77,Starter retail,high-street,Afternoon to evening,"District-town retail demand usually consolidates on one branded market road before spreading wider.",District-town retail rollout
+Semi-Urban,Retail,{city} Mandi and Bazaar Cluster,74,Starter retail,high-street,Afternoon to evening,"Semi-urban retail pull often centers around mandi-linked trading and bazaar movement.",Semi-urban retail cluster
+Urban,Salon,{city} Premium Grooming Belt,86,Service studio,high-street,Afternoon to evening,"Urban salon demand clusters in premium grooming-led service corridors.",Premium salon launch
+Tier-2,Salon,{city} Residential Service Cluster,80,Neighborhood salon,high-street,Afternoon to evening,"Tier-2 service brands rely on high-repeat residential grooming catchments.",Salon repeat market
+Tier-3,Salon,{city} District Service Market,75,Neighborhood salon,high-street,Afternoon to evening,"District towns support grooming businesses through dense residential repeat and market-day traffic.",District grooming market
+Urban,Bakery,{city} Dessert and Cafe Strip,84,Scale bakery,high-street,Afternoon to evening,"Urban bakery demand grows best in mixed dessert-cafe streets.",Bakery and dessert format
+Tier-2,Bakery,{city} Main Sweet Market,78,Support bakery,high-street,Evening,"Tier-2 bakery demand clusters near sweet shops and evening market activity.",Bakery starter market
+Tier-3,Bakery,{city} District Sweet Line,74,Starter bakery,high-street,Evening,"District-town bakery and dessert demand usually forms near legacy sweet and gifting lanes.",District bakery launch
+Urban,Gym,{city} Fitness Membership Corridor,84,Scale gym,high-street,Morning and evening,"Urban fitness brands scale best around upper-income membership corridors.",Gym rollout
+Tier-2,Gym,{city} Residential Wellness Cluster,78,Support gym,high-street,Morning and evening,"Tier-2 gym demand depends on residential repeat and commute convenience.",Neighborhood fitness market
+Tier-3,Gym,{city} District Wellness Hub,72,Starter gym,high-street,Morning and evening,"District fitness demand is usually concentrated around one accessible town-center wellness cluster.",District fitness rollout

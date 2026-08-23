@@ -1,0 +1,6 @@
+metric_key,label,value,period,detail,source_label,source_url
+population_total,India population,1.45 billion,2024,"World Bank population total reference for India.",World Bank,https://data.worldbank.org/indicator/SP.POP.TOTL?locations=IN
+real_gdp_growth,Real GDP growth,6.5%,FY2024-25,"National Statistics Office provisional estimate of real GDP growth for FY2024-25.",PIB / MoSPI,https://www.pib.gov.in/PressReleasePage.aspx?PRID=2132580
+nominal_gdp,Nominal GDP,INR 330.68 lakh crore,FY2024-25,"National Statistics Office provisional estimate of nominal GDP at current prices for FY2024-25.",PIB / MoSPI,https://www.pib.gov.in/PressReleasePage.aspx?PRID=2132580
+internet_subscribers,Internet subscribers,1028.61 million,December 2025,"TRAI telecom subscription update for India internet subscribers.",TRAI,https://www.trai.gov.in/notifications/press-release/trai-releases-telecom-subscription-data-31st-december-2025
+broadband_subscribers,Broadband subscribers,1003.65 million,December 2025,"TRAI telecom subscription update for India broadband subscribers.",TRAI,https://www.trai.gov.in/notifications/press-release/trai-releases-telecom-subscription-data-31st-december-2025
